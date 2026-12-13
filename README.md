@@ -1,3 +1,14 @@
+<!-- GEN-CATALOG-OVERVIEW -->
+## О проекте / About
+
+**RU.** Асинхронный API управления задачами на FastAPI, SQLAlchemy 2, JWT и Alembic. Предусмотрены Docker Compose, тесты и метрики.
+
+**EN.** Asynchronous task-management API built with FastAPI, SQLAlchemy 2, JWT and Alembic. Includes Docker Compose, tests and metrics.
+
+[Каталог / Portfolio](https://genocide12.github.io/) · [GitHub](https://github.com/Genocide12/task-manager)
+
+<!-- /GEN-CATALOG-OVERVIEW -->
+
 # 🚀 Task Manager API
 
 Production-ready Task Management API с современной layered архитектурой, async/await, JWT аутентификацией и comprehensive тестированием.
