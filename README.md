@@ -1,3 +1,24 @@
+<!-- GEN-REPO-SHOWCASE -->
+<p align="center"><img src=".github/gen-cover.svg" alt="Task Manager API — project cover" width="100%"></p>
+
+# Task Manager API
+
+[Русский](#русский) · [English](#english) · [Releases](https://github.com/Genocide12/task-manager/releases) · [Issues](https://github.com/Genocide12/task-manager/issues) · [GEN Projects](https://genocide12.github.io/)
+
+## Русский
+
+Асинхронный API управления задачами на FastAPI, SQLAlchemy 2, JWT и Alembic. Предусмотрены Docker Compose, тесты и метрики.
+
+[Инструкции и запуск](.github/GEN-GUIDE.md)
+
+## English
+
+Asynchronous task-management API built with FastAPI, SQLAlchemy 2, JWT and Alembic. Includes Docker Compose, tests and metrics.
+
+[Setup and release notes](.github/GEN-GUIDE.md)
+
+<!-- /GEN-REPO-SHOWCASE -->
+
 <!-- GEN-CATALOG-OVERVIEW -->
 ## О проекте / About
 
